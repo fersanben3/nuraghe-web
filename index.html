@@ -148,6 +148,7 @@ h2{font-size:clamp(2.4rem,4.2vw,4.2rem);line-height:1.13}
   .mobile-menu summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   .mobile-menu[open] summary{background:#174344}
   .mobile-menu .mobile-nav{position:absolute;top:calc(100% + 10px);right:0;width:min(330px,calc(100vw - 36px));padding:10px 0;background:#082b2d;border:1px solid #dfc38c80;box-shadow:0 18px 32px #001b1dcc;z-index:100;display:flex;flex-direction:column;gap:0}
+  .mobile-menu:not([open]) > .mobile-nav{display:none}
   .mobile-nav a{display:block;padding:12px 18px;font-size:.9rem;color:var(--white);text-decoration:none}
   .mobile-nav a:hover,.mobile-nav a:focus-visible{background:#174344;color:var(--gold)}
   .mobile-nav .nav-buy{color:var(--gold);border-top:1px solid #dfc38c55;margin-top:4px}
