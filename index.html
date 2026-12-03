@@ -330,6 +330,8 @@ document.querySelectorAll('.site-header a[href^="#"]').forEach(link=>link.addEve
   if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
   const target=document.getElementById(link.hash.slice(1));if(!target)return;
   anchorCleanup();
+  // En escritorio conservar el desplazamiento nativo, sin reajustes tardíos.
+  if(window.matchMedia('(min-width:981px)').matches)return;
   let active=true, timer=0, finish=0;
   const header=document.querySelector('.site-header');
   const align=()=>{if(!active)return;const y=Math.max(0,Math.min(window.scrollY+target.getBoundingClientRect().top-header.getBoundingClientRect().height,document.documentElement.scrollHeight-window.innerHeight));if(Math.abs(window.scrollY-y)>2)window.scrollTo({top:y,behavior:'instant'});};
