@@ -197,7 +197,7 @@ main>section:nth-of-type(even){background:var(--fondo-verde-2);color:var(--white
 .scientific-profile{margin-top:37px;padding:28px 0 0;border-top:1px solid #092e3040}.scientific-profile h3{font:normal 1.65rem Georgia,serif;margin:12px 0 18px}.scientific-profile .profile-caption{font-size:.73rem;margin:10px 0 0}.scientific-profile .link{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 
 /* Reservar el espacio de las fotografías de altura variable solo en escritorio. */
-@media(min-width:981px){.photo-grid figure:first-child .photo-open img{aspect-ratio:1050 / 788}.stintino img{aspect-ratio:2048 / 1180}}
+@media(min-width:981px){.photo-grid figure:nth-child(-n+2) .photo-open img{aspect-ratio:1050 / 788}.photo-grid figure:nth-child(n+3) .photo-open img{aspect-ratio:1050 / 1400}.stintino img{aspect-ratio:2048 / 1180}.hero-book-photo{aspect-ratio:946 / 1452}.event-poster img{aspect-ratio:1024 / 1536}html{scroll-behavior:auto;overflow-anchor:none}}
 </style>
 </head>
 
